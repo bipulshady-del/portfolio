@@ -49,6 +49,15 @@ export default function Contact() {
             <FaTiktok /> TikTok
           </a>
 
+           <a
+            href="https://github.com/bipulshady-del"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="flex items-center justify-center gap-2 bg-black hover:bg-gray-800 p-3 rounded-xl font-semibold"
+          >
+            <FaGithub /> GitHub
+          </a>
+
         </div>
       </div>
     </div>
